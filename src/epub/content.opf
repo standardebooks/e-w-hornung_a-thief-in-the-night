@@ -50,7 +50,7 @@
 		<dc:language>en-US</dc:language>
 		<dc:source>https://www.gutenberg.org/ebooks/2098</dc:source>
 		<dc:source>https://archive.org/details/athiefinnightfu01horngoog</dc:source>
-		<meta property="schema:wordCount">63765</meta>
+		<meta property="schema:wordCount">63766</meta>
 		<meta property="schema:educationalLevel">79.09</meta>
 		<link href="https://en.wikipedia.org/wiki/A_Thief_in_the_Night_(short_story_collection)" rel="schema:sameAs"/>
 		<meta id="vcs-repository" property="schema:workExample">schema:workExample</meta>
